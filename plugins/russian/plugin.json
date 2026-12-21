@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "nerowolfe75.russian",
+  "name": "Russian Language Pack",
+  "description": "Russian (ru-RU) interface localization for Winc.",
+  "version": "1.0.0",
+  "winc": ">=0.3.978",
+  "license": "GPL-3.0-or-later",
+  "contributes": {
+    "localizations": [
+      {
+        "id": "ru-RU",
+        "name": "Русский",
+        "path": "ru-RU"
+      }
+    ]
+  }
+}
