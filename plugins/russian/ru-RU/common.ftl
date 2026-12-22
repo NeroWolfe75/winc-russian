@@ -33,7 +33,7 @@ common-trash-confirm-folder = Переместить папку «{ $name }» и
 common-trash-confirm-item = Переместить «{ $name }» в { common-trash }?
 common-trash-confirm-items =
     { $count ->
-        [one] Переместить этот элемент в { common-trash }?
+        [one] Переместить { $count } элемент в { common-trash }?
         [few] Переместить эти { $count } элемента в { common-trash }?
         [many] Переместить эти { $count } элементов в { common-trash }?
        *[other] Переместить эти { $count } элемента в { common-trash }?

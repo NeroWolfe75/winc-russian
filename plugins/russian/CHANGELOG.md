@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+- Fix count variables in plugin summaries and imports.
+- Escape Markdown image filename placeholders in Fluent.
+- Correct the LSP installation action and trash confirmation plurals.
+
 ## 1.2.0
 
 - Align Russian terminology for editor, Markdown, Git and settings.

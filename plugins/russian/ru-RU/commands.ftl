@@ -474,7 +474,7 @@ cmd-cli-plugin-summary =
         [many] { $errors } ошибок
        *[other] { $errors } ошибки
     }, { $warnings ->
-        [one] { $errors } предупреждение
+        [one] { $warnings } предупреждение
         [few] { $warnings } предупреждения
         [many] { $warnings } предупреждений
        *[other] { $warnings } предупреждения
@@ -519,12 +519,12 @@ cmd-cli-plugin-import-converted =
         [many] { $snippets } сниппетов
        *[other] { $snippets } сниппета
     }, { $languages ->
-        [one] { $snippets } язык
+        [one] { $languages } язык
         [few] { $languages } языка
         [many] { $languages } языков
        *[other] { $languages } языка
     } и { $themes ->
-        [one] { $snippets } тема
+        [one] { $themes } тема
         [few] { $themes } темы
         [many] { $themes } тем
        *[other] { $themes } темы

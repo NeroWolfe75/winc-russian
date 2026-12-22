@@ -122,4 +122,4 @@ lsp-install-enable-terminal = Включить терминал и устано�
 lsp-install-requires = Требуется { $tool } для запуска «{ $command }»
 lsp-install-typescript-guide = Для TypeScript 7 выберите «tsc --lsp --stdio». Для старого сервера нужен TypeScript 5/6, затем запустите «{ $command }».
 lsp-install-path = Установка завершена, но «{ $server }» не найден. Проверьте PATH.
-lsp-install-with-terminal = Включено терминал и установить
+lsp-install-with-terminal = Включить терминал и установить
