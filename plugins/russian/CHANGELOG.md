@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0
+
+- Align Russian terminology for editor, Markdown, Git and settings.
+- Clarify labels and descriptions based on interface review.
+- Expand abbreviated labels and replace long dashes with hyphens.
+- Preserve the Winc 0.3.1030 catalog and its message variables.
+
+## 1.1.0
+
+- Unify Russian terminology across commands, context menus, status controls and settings.
+- Clarify tab and file operations, Git actions, LSP controls and editor settings.
+- Restore missing diagnostic details and correct Russian plural forms.
+- Retain all 4,373 messages for Winc 0.3.1030.
+
 ## 1.0.0
 
 - Initial standalone Russian interface language plugin.

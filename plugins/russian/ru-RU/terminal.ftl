@@ -39,7 +39,7 @@ terminal-output-restored = Вывод прошлой сессии
 terminal-no-failed-commands = Нет команд с ошибками
 terminal-run-failed-diagnostic = Ошибка команды: { $command }
 terminal-no-error-location = В выводе последней ошибки не найдены пути к файлам
-terminal-error-position = Ошибка { $index }/{ $total }: { common-key-enter } — открыть
+terminal-error-position = Ошибка { $index }/{ $total }: { common-key-enter } - открыть
 terminal-folded-lines-unit =
     { $count ->
         [one] строка
@@ -143,7 +143,7 @@ terminal-python-confirm-decline = Не загружать
 terminal-python-placeholder = Выберите Python или введите путь…
 terminal-python-count =
     { $count ->
-        [one] 1 интерпретатор
+        [one] { $count } интерпретатор
         [few] { $count } интерпретатора
         [many] { $count } интерпретаторов
        *[other] { $count } интерпретатора

@@ -81,7 +81,7 @@ git-peek-more-files =
     }
 git-stash-more =
     { $count ->
-        [one] ещё 1 стеш…
+        [one] ещё { $count } стеш…
         [few] ещё { $count } стеша…
         [many] ещё { $count } стешей…
        *[other] ещё { $count } стеша…
@@ -94,7 +94,7 @@ git-stash-drop = Удалить
 git-stash-drop-all = Удалить все стеши
 git-stash-drop-all-confirm =
     { $count ->
-        [one] Удалить 1 стеш?
+        [one] Удалить { $count } стеш?
         [few] Удалить { $count } стеша?
         [many] Удалить { $count } стешей?
        *[other] Удалить { $count } стеша?
@@ -154,7 +154,7 @@ git-branch-copy-name = Копировать имя ветки
 git-branch-copied = Имя ветки скопировано: «{ $name }»
 git-tag-new-title = Новый тег
 git-tag-new-message = Сообщение
-git-tag-new-message-placeholder = Необязательно (пусто — легковесный тег)
+git-tag-new-message-placeholder = Необязательно (пусто - легковесный тег)
 git-tag-new-invalid = Имя тега не должно содержать пробелов и начинаться с «-»
 git-tag-new-exists = Тег с таким именем уже существует
 git-tag-new-branch = Новая ветка от тега…
@@ -184,7 +184,7 @@ git-remote-url-invalid = Неверный URL
 git-remote-remove-confirm = Удалить сервер «{ $name }»?
 git-remote-remove-confirm-detail = Конфигурация и ветки отслеживания будут удалены. На сервере ничего не изменится.
 git-remote-remove-confirm-button = Удалить
-git-clone-title = Клонирование репо
+git-clone-title = Клонирование репозитория
 git-clone-url = URL
 git-clone-url-placeholder = https://example.com/repo.git или git@example.com:repo.git
 git-clone-name-placeholder = Из URL
@@ -244,7 +244,7 @@ git-op-failed-in = Ошибка ({ $what }) в «{ $name }»: { $error }
 git-worktree-group = Рабочие деревья
 git-worktree-more =
     { $count ->
-        [one] ещё 1 worktree…
+        [one] ещё { $count } worktree…
         [few] ещё { $count } worktree…
         [many] ещё { $count } worktree…
        *[other] ещё { $count } worktree…
@@ -344,7 +344,7 @@ git-log-refs-title = Ссылки ({ $count })
 git-log-refs-local = Локальные ветки
 git-log-refs-remote = Удалённые ветки
 git-log-refs-tags = Теги
-git-log-refs-hint = Двойной клик — переключить · ПКМ — меню
+git-log-refs-hint = Двойной клик - переключить · ПКМ - меню
 git-log-refresh = Обновить
 git-log-locate-head = Перейти к HEAD
 git-log-show-branches = Показать ветки
@@ -357,7 +357,7 @@ git-log-expand-branches = Развернуть все ветки
 git-log-collapse-branches = Свернуть все ветки
 git-compare-title = Сравнение версий
 git-compare-range-title = Изменения в { $count } коммитах
-git-log-path-placeholder = Путь или шаблон, напр. *.rs
+git-log-path-placeholder = Путь или шаблон, например *.rs
 git-log-filter-date = Дата
 git-log-filter-path = Путь
 git-log-filter-branches = { $count } веток
@@ -365,7 +365,7 @@ git-log-filter-authors = { $count } авторов
 git-log-filter-paths = { $count } путей
 git-go-to-title = Переход к хешу, ветке или тегу
 git-go-to-label = Цель
-git-go-to-placeholder = Хеш, ветка или тег, напр. a1b2c3d или main
+git-go-to-placeholder = Хеш, ветка или тег, например a1b2c3d или main
 git-go-to-button = Перейти
 git-go-to-invalid = Без пробелов и не начинается с «-»
 git-go-to-unresolved = Коммит, ветка или тег не найдены
@@ -459,7 +459,7 @@ git-commit-done-in = Коммит { $oid } в «{ $name }»
 git-commit-failed-in = Не удалось закоммитить в «{ $name }»: { $error }
 git-commit-push-others =
     { $count ->
-        [one] Также отправляет 1 репозиторий: { $names }
+        [one] Также отправляет { $count } репозиторий: { $names }
         [few] Также отправляет { $count } репозитория: { $names }
         [many] Также отправляет { $count } репозиториев: { $names }
        *[other] Также отправляет { $count } репозитория: { $names }
@@ -468,7 +468,7 @@ git-push-others-failed = Текущий репозиторий отправле�
 git-commit-partial = закоммичено в { $done }; { $name }: { $error }
 git-commit-others-left =
     Закоммичено. { $count ->
-        [one] 1 отмеченный файл в других репозиториях не
+        [one] { $count } отмеченный файл в других репозиториях не
         [few] { $count } отмеченных файла в других репозиториях не
         [many] { $count } отмеченных файлов в других репозиториях не
        *[other] { $count } отмеченных файла в других репозиториях не
@@ -484,7 +484,7 @@ git-generate-failed = Не удалось сгенерировать сообщ�
 git-generate-empty = Модель не вернула сообщение коммита
 git-commit-todo-confirm =
     { $count ->
-        [one] В новых строках 1 TODO или FIXME
+        [one] В новых строках { $count } TODO или FIXME
         [few] В новых строках { $count } TODO или FIXME
         [many] В новых строках { $count } TODO или FIXME
        *[other] В новых строках { $count } TODO или FIXME
@@ -493,42 +493,42 @@ git-commit-todo-confirm-detail = Всё равно закоммитить?
 git-commit-todo-confirm-button = Закоммитить
 git-commit-reformatted =
     { $count ->
-        [one] Отформатирован 1 файл перед коммитом
+        [one] Отформатирован { $count } файл перед коммитом
         [few] Отформатировано { $count } файла перед коммитом
         [many] Отформатировано { $count } файлов перед коммитом
        *[other] Отформатировано { $count } файла перед коммитом
     }
 git-commit-reformat-failed =
     { $count ->
-        [one] Не удалось отформатировать 1 файл; закоммичен как есть
+        [one] Не удалось отформатировать { $count } файл; закоммичен как есть
         [few] Не удалось отформатировать { $count } файла; закоммичены как есть
         [many] Не удалось отформатировать { $count } файлов; закоммичены как есть
        *[other] Не удалось отформатировать { $count } файла; закоммичены как есть
     }
 git-commit-fixed =
     { $count ->
-        [one] Исправлен 1 файл перед коммитом
+        [one] Исправлен { $count } файл перед коммитом
         [few] Исправлено { $count } файла перед коммитом
         [many] Исправлено { $count } файлов перед коммитом
        *[other] Исправлено { $count } файла перед коммитом
     }
 git-commit-fix-failed =
     { $count ->
-        [one] Не удалось исправить 1 файл; закоммичен как есть
+        [one] Не удалось исправить { $count } файл; закоммичен как есть
         [few] Не удалось исправить { $count } файла; закоммичены как есть
         [many] Не удалось исправить { $count } файлов; закоммичены как есть
        *[other] Не удалось исправить { $count } файла; закоммичены как есть
     }
 git-commit-fixed-reformatted =
     { $count ->
-        [one] Исправлен и отформатирован 1 файл перед коммитом
+        [one] Исправлен и отформатирован { $count } файл перед коммитом
         [few] Исправлено и отформатировано { $count } файла перед коммитом
         [many] Исправлено и отформатировано { $count } файлов перед коммитом
        *[other] Исправлено и отформатировано { $count } файла перед коммитом
     }
 git-commit-fix-reformat-failed =
     { $count ->
-        [one] Не удалось исправить или отформатировать 1 файл; закоммичен как есть
+        [one] Не удалось исправить или отформатировать { $count } файл; закоммичен как есть
         [few] Не удалось исправить или отформатировать { $count } файла; закоммичены как есть
         [many] Не удалось исправить или отформатировать { $count } файлов; закоммичены как есть
        *[other] Не удалось исправить или отформатировать { $count } файла; закоммичены как есть
@@ -539,12 +539,12 @@ git-undo-commit-confirm-button = Отменить коммит
 git-force-push-confirm = Принудительная отправка «{ $branch }»?
 git-force-push-confirm-detail =
     { $count ->
-        [one] 1 коммит на сервере будет заменён вашей версией. Если другие уже отправили новые коммиты, отправка будет отклонена.
+        [one] { $count } коммит на сервере будет заменён вашей версией. Если другие уже отправили новые коммиты, отправка будет отклонена.
         [few] { $count } коммита на сервере будут заменены вашими версиями. Если другие уже отправили новые коммиты, отправка будет отклонена.
         [many] { $count } коммитов на сервере будут заменены вашими версиями. Если другие уже отправили новые коммиты, отправка будет отклонена.
        *[other] { $count } коммита на сервере будут заменены вашими версиями. Если другие уже отправили новые коммиты, отправка будет отклонена.
     }
-git-force-push-confirm-button = Force push
+git-force-push-confirm-button = Принудительно отправить
 git-force-push-to-confirm = Принудительно отправить в «{ $remote }/{ $target }»?
 git-force-push-to-confirm-detail =
     Замена удалённой ветки на «{ $source }» может удалить коммиты, существующие только на сервере.
@@ -556,7 +556,7 @@ git-push-confirm-publish-button = Опубликовать
 git-push-confirm-review = Обзор коммитов
 git-push-confirm-more =
     { $count ->
-        [one] и ещё 1 коммит
+        [one] и ещё { $count } коммит
         [few] и ещё { $count } коммита
         [many] и ещё { $count } коммитов
        *[other] и ещё { $count } коммита
@@ -565,7 +565,7 @@ git-push-confirm-push-button = Отправить
 git-push-confirm-sync = Синхронизировать с { $upstream }?
 git-push-confirm-sync-detail = Вытянет { $behind } и отправит { $ahead } коммитов ({ $target }).
 git-push-confirm-sync-detail-to = Вытянет { $behind } коммитов из { $target } и отправит { $ahead } в { $destination }.
-git-push-confirm-sync-button = Синхр.
+git-push-confirm-sync-button = Синхронизировать
 git-push-form-title = Отправить { $branch }
 git-push-form-title-upto = Отправить { $branch } до { $commit }
 git-push-form-remote = Сервер
@@ -587,30 +587,30 @@ git-pull-form-branch-missing = Ветка отсутствует на серве
 git-commit-stage-all-confirm = Индексировать всё и закоммитить?
 git-commit-stage-all-detail =
     { $count ->
-        [one] Ничего не индексировано. 1 файл будет индексирован и закоммичен.
+        [one] Ничего не индексировано. { $count } файл будет индексирован и закоммичен.
         [few] Ничего не индексировано. { $count } файла будут индексированы и закоммичены.
         [many] Ничего не индексировано. { $count } файлов будут индексированы и закоммичены.
        *[other] Ничего не индексировано. { $count } файла будут индексированы и закоммичены.
     }
 git-commit-stage-all-detail-untracked =
     { $count ->
-        [one] Ничего не индексировано. 1 неотслеживаемый файл будет индексирован и закоммичен.
-        [few] Ничего не индексировано. { $count } файла ({ $untracked } неотсл.) будут индексированы и закоммичены.
-        [many] Ничего не индексировано. { $count } файлов ({ $untracked } неотсл.) будут индексированы и закоммичены.
-       *[other] Ничего не индексировано. { $count } файла ({ $untracked } неотсл.) будут индексированы и закоммичены.
+        [one] Ничего не индексировано. { $count } неотслеживаемый файл будет индексирован и закоммичен.
+        [few] Ничего не индексировано. { $count } файла ({ $untracked } неотслеживаемых) будут индексированы и закоммичены.
+        [many] Ничего не индексировано. { $count } файлов ({ $untracked } неотслеживаемых) будут индексированы и закоммичены.
+       *[other] Ничего не индексировано. { $count } файла ({ $untracked } неотслеживаемых) будут индексированы и закоммичены.
     }
 git-commit-stage-all-button = Индексировать и коммит
 git-commit-push-confirm = Коммит и отправка?
 git-commit-push-confirm-scope =
     { $count ->
-        [one] 1 файл будет закоммичен в «{ $branch }» и отправлен на сервер.
+        [one] { $count } файл будет закоммичен в «{ $branch }» и отправлен на сервер.
         [few] { $count } файла будут закоммичены в «{ $branch }» и отправлены на сервер.
         [many] { $count } файлов будут закоммичены в «{ $branch }» и отправлены на сервер.
        *[other] { $count } файла будут закоммичены в «{ $branch }» и отправлены на сервер.
     }
 git-commit-push-confirm-all =
     { $count ->
-        [one] Ничего не индексировано. 1 файл будет индексирован, закоммичен в «{ $branch }» и отправлен.
+        [one] Ничего не индексировано. { $count } файл будет индексирован, закоммичен в «{ $branch }» и отправлен.
         [few] Ничего не индексировано. Все { $count } файла будут индексированы, закоммичены в «{ $branch }» и отправлены.
         [many] Ничего не индексировано. Все { $count } файлов будут индексированы, закоммичены в «{ $branch }» и отправлены.
        *[other] Ничего не индексировано. Все { $count } файла будут индексированы, закоммичены в «{ $branch }» и отправлены.
@@ -620,14 +620,14 @@ git-commit-push-confirm-button = Коммит и отправка
 git-commit-sync-confirm = Коммит и синхр.?
 git-commit-sync-confirm-scope =
     { $count ->
-        [one] 1 файл будет закоммичен в «{ $branch }», затем синхронизирован с сервером (pull → push).
+        [one] { $count } файл будет закоммичен в «{ $branch }», затем синхронизирован с сервером (pull → push).
         [few] { $count } файла будут закоммичены в «{ $branch }», затем синхронизированы с сервером (pull → push).
         [many] { $count } файлов будут закоммичены в «{ $branch }», затем синхронизированы с сервером (pull → push).
        *[other] { $count } файла будут закоммичены в «{ $branch }», затем синхронизированы с сервером (pull → push).
     }
 git-commit-sync-confirm-all =
     { $count ->
-        [one] Ничего не индексировано. 1 файл будет индексирован, закоммичен в «{ $branch }», затем синхронизирован (pull → push).
+        [one] Ничего не индексировано. { $count } файл будет индексирован, закоммичен в «{ $branch }», затем синхронизирован (pull → push).
         [few] Ничего не индексировано. Все { $count } файла будут индексированы, закоммичены в «{ $branch }», затем синхронизированы (pull → push).
         [many] Ничего не индексировано. Все { $count } файлов будут индексированы, закоммичены в «{ $branch }», затем синхронизированы (pull → push).
        *[other] Ничего не индексировано. Все { $count } файла будут индексированы, закоммичены в «{ $branch }», затем синхронизированы (pull → push).
@@ -688,11 +688,11 @@ git-no-file-in-tab = В текущей вкладке нет файла
 git-diff-title = { $name } · Изменения
 git-diff-title-changes = { $name } · Изменения
 git-diff-title-staged = { $name } · Индексированные
-git-diff-submodule = «{ $name }» — подмодуль; diff не показывается
+git-diff-submodule = «{ $name }» - подмодуль; diff не показывается
 git-diff-head-unreadable = Не удалось прочитать последнюю версию «{ $name }»: { $error }
 git-diff-index-unreadable = Не удалось прочитать индексированную версию «{ $name }»: { $error }
 git-diff-too-large = «{ $name }» слишком велик; diff не показывается
-git-diff-binary = «{ $name }» — бинарный файл; diff не показывается
+git-diff-binary = «{ $name }» - бинарный файл; diff не показывается
 git-image-diff-missing = Отсутствует в этой версии
 git-image-diff-read-failed = Не удалось прочитать изображение: { $error }
 git-image-diff-zoom = Переключить: по размеру окна / оригинал
@@ -727,14 +727,14 @@ git-commit-group-quiet = Без изменений
 git-commit-empty-in-sync = Синхронизировано с upstream
 git-commit-empty-ahead =
     { $count ->
-        [one] Впереди upstream на 1 коммит
+        [one] Впереди upstream на { $count } коммит
         [few] Впереди upstream на { $count } коммита
         [many] Впереди upstream на { $count } коммитов
        *[other] Впереди upstream на { $count } коммита
     }
 git-commit-empty-behind =
     { $count ->
-        [one] Позади upstream на 1 коммит
+        [one] Позади upstream на { $count } коммит
         [few] Позади upstream на { $count } коммита
         [many] Позади upstream на { $count } коммитов
        *[other] Позади upstream на { $count } коммита
@@ -751,11 +751,11 @@ git-operation-banner-conflicts =
        *[other] Идёт: { $operation } · конфликты в { $count } файлах
     }
 git-operation-abort = Прервать
-git-commit-message-placeholder = Сообщение ({ $key } — коммит)
+git-commit-message-placeholder = Сообщение ({ $key } - коммит)
 git-commit-message-amend-placeholder = Новое сообщение коммита
 git-branch-picker-placeholder = Найти или создать ветку
 git-branch-picker-new = Новая ветка
-git-branch-picker-new-worktree = Новый worktree
+git-branch-picker-new-worktree = Новое рабочее дерево (Worktree)
 git-branch-picker-create-row = Создать ветку «{ $name }»
 git-branch-picker-current = Текущая
 git-location-picker-placeholder = Поиск репозиториев
@@ -771,7 +771,7 @@ git-location-prune = Очистить устаревшие
 git-location-forget = Убрать из списка
 git-tip-other-worktrees =
     { $count ->
-        [one] В 1 другом worktree есть незакоммиченные изменения
+        [one] В { $count } другом worktree есть незакоммиченные изменения
         [few] В { $count } других worktree есть незакоммиченные изменения
         [many] В { $count } других worktree есть незакоммиченные изменения
        *[other] В { $count } других worktree есть незакоммиченные изменения
@@ -780,26 +780,26 @@ git-tip-fetch = Получить с серверов
 git-tip-in-sync = Получить с серверов (синхр. с { $upstream })
 git-tip-push =
     { $count ->
-        [one] Отправить 1 коммит
+        [one] Отправить { $count } коммит
         [few] Отправить { $count } коммита
         [many] Отправить { $count } коммитов
        *[other] Отправить { $count } коммита
     } в { $target }
 git-tip-pull =
     { $count ->
-        [one] Вытянуть 1 коммит
+        [one] Вытянуть { $count } коммит
         [few] Вытянуть { $count } коммита
         [many] Вытянуть { $count } коммитов
        *[other] Вытянуть { $count } коммита
     } из { $upstream }
-git-tip-both = Синхр. с { $upstream }: pull { $behind }, push { $ahead }
+git-tip-both = Синхронизация с { $upstream }: входящих { $behind }, исходящих { $ahead }
 git-tip-publish = Опубликовать ветку на сервере и задать upstream
 git-tip-publish-to = Опубликовать ветку в { $target }
 git-tip-both-to = Pull { $behind } из { $upstream }, push { $ahead } в { $target }
 git-switch-dirty = Переключиться на «{ $branch }» с незакоммиченными изменениями?
 git-switch-dirty-detail =
     { $count ->
-        [one] В «{ $current }» не закоммичен 1 файл.
+        [one] В «{ $current }» не закоммичен { $count } файл.
         [few] В «{ $current }» не закоммичено { $count } файла.
         [many] В «{ $current }» не закоммичено { $count } файлов.
        *[other] В «{ $current }» не закоммичено { $count } файла.
@@ -822,7 +822,7 @@ git-branch-picker-remote = Удалённые
 git-commit-button = Коммит
 git-commit-button-files =
     { $count ->
-        [one] Коммит (1 файл)
+        [one] Коммит ({ $count } файл)
         [few] Коммит ({ $count } файла)
         [many] Коммит ({ $count } файлов)
        *[other] Коммит ({ $count } файла)
@@ -836,7 +836,7 @@ git-commit-into-pushed = Нужен force push
 git-commit-undo = Отменить
 git-commit-next-push = Отправить
 git-commit-next-pull = Получить и объединить
-git-commit-next-both = Синхр.
+git-commit-next-both = Синхронизировать
 git-commit-next-publish = Опубликовать
 git-commit-button-amend = Править коммит
 git-commit-button-rebase = Коммит и ребейз
@@ -861,7 +861,7 @@ git-log-filter-remote = Удалённые
 git-log-filter-all = Все
 git-log-filter-repo = Репозиторий
 git-log-filter-branch = Ветка
-git-log-select-hint = — переключить
+git-log-select-hint = - переключить
 git-log-select-clear = Сбросить
 git-log-select-apply = Применить
 git-log-select-empty = Нет совпадений
@@ -962,7 +962,7 @@ git-panel-move-to-panel = Журнал в панель
 git-panel-show = Показать панель Git
 git-panel-hide = Скрыть панель Git
 git-history-title = { $name } · История
-git-lines-history-title = { $name }:{ $start }–{ $end } · История
+git-lines-history-title = { $name }:{ $start }-{ $end } · История
 git-log-target-not-loaded = Целевой коммит ещё не загружен. Прокрутите список ниже и повторите
 git-log-parent-not-loaded = Родительский коммит ещё не загружен. Прокрутите список ниже и повторите
 git-log-loading-target = Загрузка истории… ({ $count })
@@ -1056,7 +1056,7 @@ git-op-mark-resolved = пометка «{ $name }» как решённого
 ## Line changes in the editor
 
 git-change-line = Строка { $line }
-git-change-lines = Строки { $start }–{ $end }
+git-change-lines = Строки { $start }-{ $end }
 git-change-added = Добавлено · { $lines }
 git-change-modified = Изменено · { $lines }
 git-change-deleted-at-start =
@@ -1136,7 +1136,7 @@ git-changelist-new-placeholder = Имя списка
 git-changelist-new-hint = Хранится только локально
 git-changelist-rename-title = Переименовать список
 git-changelist-rename-placeholder = Новое имя списка
-git-changelist-rename-hint = Enter — готово
+git-changelist-rename-hint = Enter - готово
 git-changelist-name-empty = Имя списка не может быть пустым
 git-changelist-name-duplicate = Список с таким именем уже существует
 git-commit-group-staged = Индексированные
@@ -1196,7 +1196,7 @@ git-rebase-empty-message = Для коммита с Reword нужно сообщ
 git-rebase-stopped = Ребейз на паузе. Нажмите «Продолжить ребейз», когда закончите
 git-rebase-pushed-warning =
     { $count ->
-        [one] 1 коммит уже отправлен; после потребуется force push
+        [one] { $count } коммит уже отправлен; после потребуется force push
         [few] { $count } коммита уже отправлены; после потребуется force push
         [many] { $count } коммитов уже отправлены; после потребуется force push
        *[other] { $count } коммита уже отправлены; после потребуется force push
@@ -1219,7 +1219,7 @@ git-drop-commit-confirm = Удалить «{ $subject }»?
 git-drop-commit-confirm-detail = Изменения будут удалены из текущей ветки.
 git-drop-commit-confirm-later =
     { $count ->
-        [one] Будет переприменён 1 последующий коммит.
+        [one] Будет переприменён { $count } последующий коммит.
         [few] Будут переприменены { $count } последующих коммита.
         [many] Будут переприменены { $count } последующих коммитов.
        *[other] Будут переприменены { $count } последующих коммита.
@@ -1250,8 +1250,8 @@ git-combined-files =
     }
 git-combined-open-file = Открыть файл
 git-combined-open-diff = Открыть в Diff
-git-combined-previous = Пред. изменение
-git-combined-next = След. изменение
+git-combined-previous = Предыдущее изменение
+git-combined-next = Следующее изменение
 git-combined-collapse-files = Свернуть все файлы
 git-combined-expand-files = Развернуть все файлы
 git-generate-prompt-failed = Нет доступа к промпту коммита: { $error }

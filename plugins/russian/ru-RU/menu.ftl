@@ -24,10 +24,10 @@ menu-window-bring-all-to-front = Все окна вперёд
 
 ## Status bar menus
 
-menu-reopen-with-encoding = Переоткрыть с кодировкой
-menu-save-with-encoding = Сохранить с кодировкой
+menu-reopen-with-encoding = Открыть заново в кодировке
+menu-save-with-encoding = Сохранить в кодировке
 menu-indent-size = Размер отступа
-menu-tab-size = Размер Tab
+menu-tab-size = Размер табуляции
 
 ## Editor and file menus
 
@@ -42,13 +42,13 @@ menu-copy-link-text = Текст ссылки
 menu-copy-link-url = URL ссылки
 menu-open-recent-in-new-window = Открыть «{ $name }» в новом окне
 menu-copied-path = Путь скопирован
-menu-copied-relative-path = Отн. путь скопирован
+menu-copied-relative-path = Относительный путь скопирован
 menu-copied-file-name = Имя файла скопировано
-menu-copy-as-prompt = Как промпт
+menu-copy-as-prompt = Копировать как промпт
 menu-copied-as-prompt = Скопировано как промпт
 menu-copied-as-prompt-skipped =
     { $count ->
-        [one] Скопировано; пропущен 1 файл
+        [one] Скопировано; пропущен { $count } файл
         [few] Скопировано; пропущено { $count } файла
         [many] Скопировано; пропущено { $count } файлов
        *[other] Скопировано; пропущено { $count } файла
@@ -118,24 +118,24 @@ menu-rename-group = Переименовать проект…
 menu-open-group = Открыть проект
 menu-save-project = Сохранить проект…
 menu-close-project = Закрыть проект
-menu-open-in-new-window = В новом окне
-menu-open-in-terminal = В терминале
+menu-open-in-new-window = Открыть в новом окне
+menu-open-in-terminal = Открыть в терминале
 menu-run-in-terminal = Запустить в терминале
 menu-close-tabs-right = Закрыть справа
 menu-close-tabs-left = Закрыть слева
-menu-close-saved-tabs = Закрыть сохранённые
+menu-close-saved-tabs = Закрыть вкладки без изменений
 menu-compare-selected = Сравнить выбранные
 menu-compare = Сравнить
-menu-compare-with-clipboard = С буфером обмена
-menu-compare-selection-with-clipboard = Выделение с буфером
-menu-compare-with-saved = С сохранённой версией
-menu-compare-with-branch = С веткой…
-menu-compare-with-previous = С пред. версией
-menu-compare-with-tab = С «{ $name }»
-menu-compare-with-active-tab = С текущей вкладкой
-menu-compare-with-other-tab = С другой вкладкой
+menu-compare-with-clipboard = Сравнить с буфером обмена
+menu-compare-selection-with-clipboard = Сравнить выделение с буфером обмена
+menu-compare-with-saved = Сравнить с сохранённой версией
+menu-compare-with-branch = Сравнить с веткой…
+menu-compare-with-previous = Сравнить с предыдущей версией
+menu-compare-with-tab = Сравнить с «{ $name }»
+menu-compare-with-active-tab = Сравнить с текущей вкладкой
+menu-compare-with-other-tab = Сравнить с другой вкладкой
 menu-download = Скачать…
-menu-reveal-in-tree = Показать в дереве
+menu-reveal-in-tree = Показать в дереве файлов
 menu-tree-collapse-all = Свернуть все папки
 menu-tree-locate = Показать активный файл
 menu-tree-filter = Фильтр по имени
@@ -171,13 +171,13 @@ menu-table-align-right = По правому краю
 
 ## Git menu items
 
-menu-new-worktree = Новый worktree…
+menu-new-worktree = Новое рабочее дерево…
 menu-git = Git
-menu-git-fetch = Получить изменения
-menu-git-pull = Получить и объединить
-menu-git-push = Отправить
+menu-git-fetch = Получить изменения (Fetch)
+menu-git-pull = Получить и применить изменения (Pull)
+menu-git-push = Отправить изменения (Push)
 menu-git-continue = Продолжить
-menu-git-show-diff = Показать Diff
+menu-git-show-diff = Показать изменения
 menu-git-open-file = Открыть файл
 menu-git-pull-rebase = Pull с ребейзом
 menu-git-pull-merge = Pull со слиянием
@@ -193,7 +193,7 @@ menu-log-edit-history = Править историю
 menu-log-navigate = Перейти
 menu-log-show-refs = Все ссылки…
 menu-git-roll-back = Откатить
-menu-git-stash-files = В стеш…
+menu-git-stash-files = Убрать изменения в черновик…
 menu-git-ignore = В .gitignore
 menu-git-exclude = В .git/info/exclude
 menu-git-ignore-file = Этот файл
@@ -203,7 +203,7 @@ menu-git-ignore-folder = Родительскую папку
 menu-git-roll-back-change = Откатить изменение
 menu-git-file-history = История файла
 menu-git-blame = Авторы строк
-menu-git-stash = В стеш…
+menu-git-stash = Убрать изменения в черновик…
 menu-log-checkout = Переключиться
 menu-log-new-worktree = В новом worktree
 menu-log-cherry-pick = Cherry-Pick в текущую
@@ -271,7 +271,7 @@ menu-git-show-output = Показать вывод Git
 menu-commit-expand-all = Развернуть все
 menu-commit-collapse-all = Свернуть все
 menu-commit-undo = Отменить коммит
-menu-commit-and-push = Коммит и push
+menu-commit-and-push = Создать коммит и отправить
 menu-commit-and-sync = Коммит и синхр.
 menu-commit-amend = Править коммит
 menu-commit-sign-off = Подписать (Signed-off-by)
@@ -281,10 +281,10 @@ menu-commit-check-todo = Проверка TODO
 menu-commit-recent-messages = Недавние сообщения
 menu-commit-co-author = Добавить соавтора
 menu-commit-no-verify = Пропустить хуки
-menu-set-read-only = Только чтение
-menu-clear-read-only = Разрешить правку
-menu-set-read-only-all = Все только чтение
-menu-clear-read-only-all = Разрешить все
+menu-set-read-only = Только для чтения
+menu-clear-read-only = Разрешить редактирование
+menu-set-read-only-all = Все файлы только для чтения
+menu-clear-read-only-all = Разрешить редактирование всех файлов
 menu-shortcut-change = Изменить клавиши…
 menu-edit-theme = Править тему
 menu-delete-theme = Удалить тему…
@@ -295,7 +295,7 @@ menu-shortcut-reset = По умолчанию
 menu-hex-copy-text = Как текст
 menu-hex-go-to = К смещению…
 menu-clear-recent = Очистить недавние…
-menu-remove-from-recent = Убрать из недавних
+menu-remove-from-recent = Удалить из списка недавних
 menu-recent-rename = Переименовать…
 menu-pin-tab = Закрепить
 menu-unpin-tab = Открепить

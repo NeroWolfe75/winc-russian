@@ -61,7 +61,7 @@ preview-markdown-diagram-collapse = Свернуть
 preview-markdown-copied = Скопировано
 preview-markdown-code-wrap-on = Перенос строк
 preview-markdown-code-wrap-off = Без переноса
-preview-markdown-link-hint = { $key }+клик — открыть
+preview-markdown-link-hint = { $key }+клик - открыть
 preview-markdown-heading-not-found = Заголовок не найден в документе
 preview-markdown-toc-pin = Закрепить оглавление
 preview-markdown-toc-unpin = Открепить оглавление
@@ -150,7 +150,7 @@ latex-progress-page = Компиляция · стр. { $page }
 latex-failed = Ошибка компиляции
 latex-problems =
     { $count ->
-        [one] 1 ошибка
+        [one] { $count } ошибка
         [few] { $count } ошибки
         [many] { $count } ошибок
        *[other] { $count } ошибки

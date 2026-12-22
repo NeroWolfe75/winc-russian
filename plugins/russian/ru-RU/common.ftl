@@ -7,7 +7,7 @@ common-open = Открыть
 common-save = Сохранить
 common-save-as-label = Сохранить как:
 common-list-separator = { ", " }
-common-open-with-default-app = Открыть по умолчанию
+common-open-with-default-app = Открыть в приложении по умолчанию
 common-reveal-in-finder = Показать в Finder
 common-reveal-in-folder =
     { $platform ->
@@ -69,7 +69,7 @@ common-link-scheme-not-allowed = Поддерживаются только сс�
 
 ## New Worktree and New Branch dialogs
 
-common-dialog-new-worktree = Новый worktree
+common-dialog-new-worktree = Новое рабочее дерево
 common-dialog-new-branch = Новая ветка
 common-dialog-branch = Ветка
 common-dialog-name = Имя

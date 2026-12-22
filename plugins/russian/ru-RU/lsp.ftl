@@ -40,7 +40,7 @@ lsp-origin-project = Используется сервер из { $project }
 ## Status bar menu and problem list.
 
 lsp-menu = LSP-сервер
-lsp-log = Журнал сервера
+lsp-log = Показать журнал сервера
 lsp-log-name = Журнал «{ $server }»
 lsp-problems = Показать проблемы
 lsp-problems-title = Проблемы
@@ -54,7 +54,7 @@ lsp-problems-hidden =
        *[other] ещё { $count } проблемы скрыты
     }
 lsp-revoke = Отключить LSP для проекта
-lsp-silence = Не спрашивать для проекта
+lsp-silence = Больше не спрашивать в этом проекте
 
 ## Enable prompt.
 
@@ -93,7 +93,7 @@ lsp-quick-fix = Быстрое испр.
 lsp-diagnostic-copied = Диагностика скопирована
 lsp-actions-refactor = Рефакторинг
 lsp-actions-other = Другое
-lsp-rename-hint = { common-key-enter } — OK · Esc — отмена
+lsp-rename-hint = { common-key-enter } - OK · Esc - отмена
 lsp-renaming = Переименование…
 lsp-rename-unavailable = LSP не может переименовать этот символ
 lsp-edit-failed = Не удалось применить правки от LSP
@@ -104,7 +104,7 @@ lsp-status-crashed = { $server } · Остановлен
 lsp-crashed = «{ $server }» неожиданно остановился
 lsp-launch-error = Проверьте путь к файлу и права на запуск.
 lsp-timeout-command = Таймаут сервера. Запустите «{ $command }» в терминале для проверки.
-lsp-timeout = Таймаут сервера. Проверьте версию сервера в терминале.
+lsp-timeout = Сервер не ответил вовремя. Запустите команду проверки версии сервера в терминале и проверьте совместимость инструментов и версий.
 lsp-invalid-capabilities = Неверные возможности сервера. Обновите сервер.
 lsp-protocol-error = Неверный ответ LSP-сервера. Обновите сервер.
 lsp-rejected = Сервер отклонил запрос. Проверьте настройки и журнал.
@@ -122,4 +122,4 @@ lsp-install-enable-terminal = Включить терминал и устано�
 lsp-install-requires = Требуется { $tool } для запуска «{ $command }»
 lsp-install-typescript-guide = Для TypeScript 7 выберите «tsc --lsp --stdio». Для старого сервера нужен TypeScript 5/6, затем запустите «{ $command }».
 lsp-install-path = Установка завершена, но «{ $server }» не найден. Проверьте PATH.
-lsp-install-with-terminal = Вкл. терминал и установить
+lsp-install-with-terminal = Включено терминал и установить

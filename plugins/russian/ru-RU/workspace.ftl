@@ -43,12 +43,12 @@ workspace-outline-too-large = Файл слишком велик для стру
 workspace-outline-reading = Чтение оглавления…
 workspace-outline-no-bookmarks = В этом PDF нет закладок
 workspace-outline-no-contents = В этой книге нет оглавления
-workspace-outline-no-symbols = В файле нет символов
+workspace-outline-no-symbols = Символы не найдены
 workspace-sidebar-commit = Коммит
 workspace-sidebar-no-folder = Папка не открыта
-workspace-tree-open-hint-key = { $key } — открыть файл или папку
+workspace-tree-open-hint-key = { $key } - открыть файл или папку
 workspace-tree-open-hint = Открыть файл или папку
-workspace-tree-open-folder-hint-key = { $key } — открыть папку
+workspace-tree-open-folder-hint-key = { $key } - открыть папку
 workspace-tree-open-folder-hint = Открыть папку
 workspace-tree-empty = Папка пуста
 workspace-tree-empty-hint = Двойной клик для создания файла
@@ -65,9 +65,13 @@ workspace-tree-copying-file = Копирование «{ $name }»… { $done } 
 workspace-tree-copying-folder = Копирование «{ $name }»… готово: { $done }
 workspace-tree-copy-canceled = Копирование отменено
 workspace-download-done-one = Скачано «{ $name }»
-workspace-download-done-many = Скачано { $count } эл.
+workspace-download-done-many = Скачано элементов: { $count }
 workspace-download-failed = Не удалось скачать «{ $name }»: { $error }
-workspace-download-skipped = { $downloaded }, пропущено { $count } эл. -> { $paths }
+workspace-download-skipped = { $downloaded }, пропущено { $count ->
+        [one] { $count } недоступный для скачивания элемент
+        [few] { $count } недоступных для скачивания элемента
+       *[other] { $count } недоступных для скачивания элементов
+    }: { $paths }
 workspace-download-failed-skipped = { $failed }. Пропущено до ошибки: { $paths }
 workspace-download-skipped-item = { $name } ({ $reason })
 workspace-download-skipped-more = { $paths } и ещё { $rest }
@@ -138,13 +142,13 @@ workspace-start-section-recent = Недавние
 workspace-search-placeholder = Поиск
 workspace-search-replace-placeholder = Замена
 workspace-search-include = Включить
-workspace-search-include-example = напр. src, *.rs
+workspace-search-include-example = например src, *.rs
 workspace-search-exclude = Исключить
 workspace-search-include-ignored = Искать в игнорируемых (.gitignore и др.)
 workspace-search-open-only = Только в открытых файлах
 workspace-search-mask-apply = Применить маску
 workspace-search-mask-pause = Пауза маски
-workspace-search-exclude-example = напр. *.min.js, docs
+workspace-search-exclude-example = например *.min.js, docs
 workspace-search-searching = Поиск…
 workspace-search-scope-project = В проекте
 workspace-search-scope-directory = Папка
@@ -309,17 +313,17 @@ workspace-goto-total =
     }
 workspace-stash-title = В стеш
 workspace-stash-placeholder = Сообщение (необязательно)
-workspace-stash-hint = Включает неотслеживаемые · { common-key-enter } — в стеш
+workspace-stash-hint = Включает неотслеживаемые · { common-key-enter } - в стеш
 workspace-picker-remote-hosts-placeholder = Выберите хост или введите user@host / host:folder
 workspace-picker-remote-containers-placeholder = Фильтр контейнеров по имени или образу…
 workspace-picker-remote-terminal-placeholder = Выберите хост или введите user@host
-workspace-picker-remote-folders-placeholder = Фильтр папок, / — войти
+workspace-picker-remote-folders-placeholder = Фильтр папок, / - войти
 workspace-picker-remote-connected = Подключён
 workspace-picker-remote-connect = Подключиться к { $host }
 workspace-picker-remote-open-here = Открыть эту папку
-workspace-picker-remote-hint-open = { common-key-enter } — открыть
+workspace-picker-remote-hint-open = { common-key-enter } - открыть
 workspace-picker-remote-add-here = Добавить папку
-workspace-picker-remote-hint-add = { common-key-enter } — добавить
+workspace-picker-remote-hint-add = { common-key-enter } - добавить
 workspace-picker-remote-hint-enter =
     { $platform ->
         [macos] ⇥ Войти · ⌘↩ Открыть
@@ -331,7 +335,7 @@ workspace-picker-remote-hint-enter-add =
        *[other] Tab Войти · Ctrl+Enter Добавить
     }
 workspace-picker-remote-select-here = Выбрать папку
-workspace-picker-remote-hint-select = { common-key-enter } — выбрать
+workspace-picker-remote-hint-select = { common-key-enter } - выбрать
 workspace-picker-remote-hint-enter-select =
     { $platform ->
         [macos] ⇥ Войти · ⌘↩ Выбрать
@@ -450,11 +454,11 @@ workspace-notice-reconnect = Повторить
 workspace-notice-cancel = Отмена
 workspace-notice-release-notes = Список изменений
 workspace-release-notes-title = Список изменений
-workspace-release-notes-missing = Для { $version } пока нет заметок. Ниже — прошлые релизы.
+workspace-release-notes-missing = Для { $version } пока нет заметок. Ниже - прошлые релизы.
 workspace-release-notes-updated = Winc обновлён до { $version }
 workspace-rename-branch-title = Переименовать ветку
 workspace-rename-branch-placeholder = Имя ветки
-workspace-rename-branch-hint = { common-key-enter } — OK
+workspace-rename-branch-hint = { common-key-enter } - OK
 
 ## Quick open
 
@@ -575,13 +579,13 @@ workspace-tip-missed-notices = Пропущенные уведомления
 workspace-tip-notices = Недавние уведомления
 workspace-tip-show-as-tree = Деревом
 workspace-tip-show-as-list = Списком
-workspace-tip-previous-conflict = Пред. конфликт
-workspace-tip-next-conflict = След. конфликт
+workspace-tip-previous-conflict = Предыдущий конфликт
+workspace-tip-next-conflict = Следующий конфликт
 workspace-tip-worktree-of = Worktree для «{ $name }» · { $path }
-workspace-tip-previous-change = Пред. изменение
-workspace-tip-next-change = След. изменение
-workspace-tip-previous-file = Пред. файл
-workspace-tip-next-file = След. файл
+workspace-tip-previous-change = Предыдущее изменение
+workspace-tip-next-change = Следующее изменение
+workspace-tip-previous-file = Предыдущий файл
+workspace-tip-next-file = Следующий файл
 workspace-tip-diff-inline = Строчный вид
 workspace-tip-diff-side-by-side = Рядом
 workspace-tip-open-diff = Открыть в diff
@@ -596,7 +600,7 @@ workspace-tip-unpin-tab = Открепить
 workspace-tip-all-tabs = Все вкладки
 workspace-tip-commit-changes =
     { $count ->
-        [one] Коммит · 1 изменение
+        [one] Коммит · { $count } изменение
         [few] Коммит · { $count } изменения
         [many] Коммит · { $count } изменений
        *[other] Коммит · { $count } изменения
@@ -632,10 +636,10 @@ workspace-status-selections =
     }
 workspace-status-selections-chars =
     { $count ->
-        [one] { $count } выделение ({ $chars } симв.)
-        [few] { $count } выделения ({ $chars } симв.)
-        [many] { $count } выделений ({ $chars } симв.)
-       *[other] { $count } выделения ({ $chars } симв.)
+        [one] { $count } выделение ({ $chars } символов)
+        [few] { $count } выделения ({ $chars } символов)
+        [many] { $count } выделений ({ $chars } символов)
+       *[other] { $count } выделения ({ $chars } символов)
     }
 workspace-status-readonly = Только чтение
 workspace-status-large-file = Большой файл
@@ -650,9 +654,9 @@ workspace-status-vim-visual-block = ВИЗУАЛ БЛОК
 workspace-status-vim-replace = ЗАМЕНА
 workspace-status-vim-recording = запись @{ $name }
 workspace-status-vim-confirm = заменить на { $text }? (y/n/a/q/l)
-workspace-picker-vim-registers = Регистры: { common-key-enter } — вставить
-workspace-picker-vim-marks = Метки: { common-key-enter } — перейти
-workspace-picker-vim-buffers = Документы: { common-key-enter } — переключить
+workspace-picker-vim-registers = Регистры: { common-key-enter } - вставить
+workspace-picker-vim-marks = Метки: { common-key-enter } - перейти
+workspace-picker-vim-buffers = Документы: { common-key-enter } - переключить
 workspace-picker-vim-empty = Нет совпадений
 workspace-reopen-discard = Отбросить и переоткрыть
 workspace-reopen-confirm = Отбросить правки и переоткрыть в другой кодировке?
@@ -680,7 +684,7 @@ workspace-key-path-none = Курсор не в ключе JSON, YAML или TOML
 
 workspace-compare-read-failed = Не удалось прочитать «{ $name }»: { $error }
 workspace-compare-too-large = «{ $name }» слишком велик для сравнения
-workspace-compare-binary = «{ $name }» — бинарный файл; сравнение недоступно
+workspace-compare-binary = «{ $name }» - бинарный файл; сравнение недоступно
 workspace-compare-identical = «{ $left }» и «{ $right }» идентичны
 
 ## Opening and saving files
@@ -700,7 +704,7 @@ workspace-project-icon-change-failed = Не удалось изменить зн
 workspace-project-unsaved = Не сохранён
 workspace-recent-project-tag = Проект
 workspace-recent-project = { $name } (Проект)
-workspace-project-file-opened = «{ $name }» — файл проекта
+workspace-project-file-opened = «{ $name }» - файл проекта
 workspace-notice-open-project = Открыть проект
 workspace-notice-trust-repository = Доверять репо…
 workspace-title-unsaved = { $name } (не сохранён)
@@ -709,7 +713,7 @@ workspace-project-invalid = «{ $name }» не является файлом п�
 workspace-project-write-failed = Не удалось обновить файл проекта «{ $name }»: { $error }
 workspace-group-rename-title = Переименовать проект
 workspace-group-rename-label = Имя
-workspace-group-rename-placeholder = Пусто — исходное имя
+workspace-group-rename-placeholder = Пусто - исходное имя
 workspace-group-rename-button = Переименовать
 workspace-group-count = { $name } +{ $count }
 workspace-drop-folder-ask = Добавить «{ $name }» в проект или открыть?
@@ -748,7 +752,7 @@ workspace-move-saving-many =
        *[other] { $count } файла ещё сохраняются и не перенесены
     }
 workspace-drop-to-open = Перетащите файл или папку в окно для открытия
-workspace-picker-unavailable = Нет диалога выбора файла. Установите xdg-desktop-portal или перетащите файл.
+workspace-picker-unavailable = Диалог выбора файлов недоступен. Установите xdg-desktop-portal с модулем для вашей среды, например xdg-desktop-portal-gtk, или перетащите файлы в окно.
 workspace-picker-failed = Не удалось открыть диалог: { $error }
 workspace-open-folder-failed = Не удалось открыть папку «{ $name }»: { $error }
 workspace-open-folder-unreadable = Не удалось прочитать «{ $name }»

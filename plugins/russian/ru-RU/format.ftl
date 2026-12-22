@@ -70,23 +70,18 @@ format-approval-needed = Сначала подтвердите разрешен�
 format-unsaved-no-language = Файл не сохранён, язык неизвестен; выберите его в строке состояния
 format-unsaved-reads-disk =
     Файл не сохранён; команде ({ $language }, { $task ->
-        [fix] испр.
-       *[other] формат.
+        [fix] исправление
+       *[other] форматирование
     }) нужен файл на диске
 format-save-note =
     { $task ->
-        [fix] испр.
-       *[other] отформ.
-    } { $count ->
-        [one] { $count } строка
-        [few] { $count } строки
-        [many] { $count } строк
-       *[other] { $count } строки
-    } ({ $tool })
+        [fix] Исправлено
+       *[other] Отформатировано
+    } строк: { $count } ({ $tool })
 format-save-step-failed =
     сбой ({ $task ->
-        [fix] испр.
-       *[other] формат.
+        [fix] исправление
+       *[other] форматирование
     }): { $error }
 format-saved-with-notes = Сохранено { $name }; { $notes }
 format-note-separator = { "; " }
@@ -137,13 +132,13 @@ format-applied-named =
     }
 format-failed =
     Ошибка ({ $task ->
-        [fix] испр.
-       *[other] формат.
+        [fix] исправление
+       *[other] форматирование
     }): { $error }
 format-failed-named =
     Ошибка ({ $task ->
-        [fix] испр.
-       *[other] формат.
+        [fix] исправление
+       *[other] форматирование
     }) «{ $name }»: { $error }
 
 ## Errors while running tools.
@@ -152,8 +147,8 @@ format-unknown-language = Не удалось определить язык фа
 format-no-fixer-configured = Для { $language } не настроен инструмент исправления ({ $names }); задайте в настройках
 format-no-auto-tool =
     Для { $language } нет авто-инструмента ({ $task ->
-        [fix] испр.
-       *[other] формат.
+        [fix] исправление
+       *[other] форматирование
     }); укажите команду в настройках
 format-tool-turned-off =
     { $task ->
@@ -205,7 +200,7 @@ format-install-quoted = «{ $name }»
 format-install-list-separator = { ", " }
 format-install-intro =
     Winc не содержит встроенных форматтеров; он использует утилиты
-    системы или проекта. После установки просто повторите —
+    системы или проекта. После установки просто повторите -
     перезапускать Winc не нужно.
 format-install-run-any = Выполните любую из команд в терминале (нужен менеджер пакетов):
 format-install-run-here = Выполните в терминале (доступно на этом ПК):
@@ -215,7 +210,7 @@ format-install-project-declared = Зависимость уже указана �
 format-install-add-to-project = Добавить как dev-зависимость проекта:
 format-install-note-rustfmt = rustfmt входит в состав Rust toolchain; установите через rustup.
 format-install-note-gofmt = gofmt входит в состав Go.
-format-install-note-eslint = ESLint обычно ставится в проект; команда установит его и создаст конфиг.
+format-install-note-eslint = ESLint обычно устанавливают в проект. Команда установит его и создаст файл настроек.
 format-install-note-clang-format = clang-format входит в Xcode и Command Line Developer Tools на macOS.
 format-install-note-swift-format = swift-format входит в Xcode 16+ и Command Line Developer Tools.
 format-install-note-xmllint = xmllint предустановлен на macOS.

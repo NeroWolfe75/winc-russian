@@ -17,7 +17,7 @@ editor-welcome-go-to-file = Перейти к файлу
 editor-welcome-find-in-files = Поиск в файлах
 editor-welcome-toggle-sidebar = Боковая панель
 editor-welcome-settings = Настройки
-editor-line-truncated = … Строка слишком длинная; показаны первые { $count } симв.
+editor-line-truncated = … Строка слишком длинная; показаны первые { $count } символов
 editor-line-show-whole = Показать всю строку
 editor-blame-uncommitted = Не закоммичено
 
@@ -128,10 +128,10 @@ editor-places-declarations-count =
     }
 editor-places-type-definitions-count =
     { $count ->
-        [one] { $count } опр. типа
-        [few] { $count } опр. типа
-        [many] { $count } опр. типа
-       *[other] { $count } опр. типа
+        [one] { $count } определение типа
+        [few] { $count } определения типа
+        [many] { $count } определений типа
+       *[other] { $count } определения типа
     }
 editor-places-bookmarks-count =
     { $count ->
@@ -160,7 +160,7 @@ editor-places-definitions-suffix = { " " }определений
 editor-places-implementations-suffix = { " " }реализаций
 editor-places-supertypes-suffix = { " " }супертипов
 editor-places-declarations-suffix = { " " }объявлений
-editor-places-type-definitions-suffix = { " " }опр. типов
+editor-places-type-definitions-suffix = { " " }определений типов
 editor-places-definitions = Определения
 editor-places-implementations = Реализации
 editor-places-supertypes = Супертипы
@@ -176,10 +176,10 @@ editor-jump-history-none = История переходов пуста
 editor-diff-identical = Различий нет
 editor-diff-unchanged-lines =
     { $count ->
-        [one] { $count } неизм. строка
-        [few] { $count } неизм. строки
-        [many] { $count } неизм. строк
-       *[other] { $count } неизм. строки
+        [one] { $count } неизменённая строка
+        [few] { $count } неизменённые строки
+        [many] { $count } неизменённых строк
+       *[other] { $count } неизменённые строки
     }
 editor-diff-empty-file = Пустой файл
 
@@ -205,9 +205,9 @@ editor-encoding-windows-1258 = Вьетнамский (Win-1258)
 editor-encoding-windows-874 = Тайский (Win-874)
 editor-encoding-lossy = Не UTF-8
 editor-encoding-binary = Бинарный
-editor-encoding-unicode-escapes = Escape Unicode (\uXXXX)
-editor-encoding-unicode-escapes-short = Escape Unicode
-editor-encoding-unencodable = «{ $char }» нельзя сохранить в { $encoding }; используйте «Сохранить с кодировкой» → UTF-8
+editor-encoding-unicode-escapes = Escape-последовательности Unicode (\uXXXX)
+editor-encoding-unicode-escapes-short = Escape-последовательности Unicode
+editor-encoding-unencodable = «{ $char }» нельзя сохранить в { $encoding }. Выберите «Сохранить в кодировке» → UTF-8.
 
 ## Reading and writing files.
 
@@ -232,7 +232,7 @@ editor-compare-saved-title = Сохранённый ↔ { $name }
 editor-compare-side-clipboard = Буфер обмена
 editor-compare-side-saved = Сохранённая версия
 editor-compare-side-line = { $name }, строка { $line }
-editor-compare-side-lines = { $name }, строки { $first }–{ $last }
+editor-compare-side-lines = { $name }, строки { $first }-{ $last }
 editor-large-no-unicode-escapes = Файл слишком велик для escape Unicode
 editor-remote-copy-no-cache = Не найдена локальная папка кэша для больших удалённых файлов
 editor-file-read-only = Файл только для чтения
@@ -368,8 +368,8 @@ editor-paste-clipboard-empty = Буфер обмена пуст
 editor-paste-clipboard-unavailable = Не удалось записать в буфер обмена
 editor-copied-image = Изображение скопировано
 editor-copy-image-failed = Не удалось скопировать изображение: { $error }
-editor-paste-copy-name = { $stem } — копия{ $ext }
-editor-paste-copy-name-numbered = { $stem } — копия { $number }{ $ext }
+editor-paste-copy-name = { $stem } - копия{ $ext }
+editor-paste-copy-name-numbered = { $stem } - копия { $number }{ $ext }
 editor-show-hex = Как Hex
 editor-encoding-hex = Шестнадцатеричный
 hex-offset = Смещение
