@@ -104,15 +104,6 @@ settings-reset = Сбросить
 settings-theme = Цветовая схема
 settings-light-theme = Светлая тема
 settings-dark-theme = Тёмная тема
-settings-app-icon = Иконка
-settings-app-icon-blue = Синяя
-settings-app-icon-graphite-orange = Графит · Оранж. точка
-settings-app-icon-white-orange = Белая · Оранж. точка
-settings-app-icon-white-blue-dot = Белая · Синяя точка
-settings-app-icon-blue-teal = Сине-бирюзовая
-settings-app-icon-graphite-blue = Графит · Синяя
-settings-app-icon-white-blue = Белая · Синяя
-settings-app-icon-white-teal = Белая · Бирюзовая
 theme-import = Импорт темы VS Code…
 theme-import-files = Цветовые темы VS Code
 theme-import-file = Выбрать локальный файл…
@@ -1183,3 +1174,7 @@ settings-plugin-remembered-none = Нет
 settings-plugin-dialog-project = Этот проект
 settings-plugin-dialog-apply = Применить
 settings-plugin-dialog-palette = { $name }: { $title }
+
+settings-indent-guides = Направляющие отступов
+
+settings-indent-guides-desc = Показывать вертикальные направляющие отступов в редакторе

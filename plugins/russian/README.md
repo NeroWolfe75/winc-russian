@@ -1,6 +1,6 @@
 # Russian Language Pack
 
-Russian (ru-RU) interface localization for Winc 0.3.978 and later. The catalog is synchronized with Winc 0.3.1030 (4,373 interface messages).
+Russian (ru-RU) interface localization for Winc 0.3.978 and later. The catalog is synchronized with Winc 0.3.1030 dev (4,376 interface messages), commit `f0e1e8558492a3c50eb7578c64d56eadef87e405`.
 
 ## Installation
 

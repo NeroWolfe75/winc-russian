@@ -112,3 +112,5 @@ net-network = Не удалось связаться с сервером
 net-server = Сервер вернул ошибку
 net-rate-limited = Слишком много запросов. Повторите позже
 net-invalid = Некорректный ответ сервера
+
+common-trash-delete-failed-many = Не удалось удалить { $count } элементов, включая «{ $name }»: { $error }

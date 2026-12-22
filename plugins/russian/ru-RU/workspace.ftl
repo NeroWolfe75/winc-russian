@@ -827,3 +827,19 @@ workspace-recent-remote = { $name } ({ $host })
 workspace-picker-snippets = { $count } сниппетов
 workspace-picker-snippets-placeholder = Поиск сниппетов
 workspace-picker-no-matching-snippets = Сниппеты не найдены
+
+workspace-open-editors = Открытые редакторы
+
+workspace-search-scope-open = Открытые файлы
+
+workspace-search-searching-scanned = 
+    { $files ->
+        [one] Проверен { $files } файл
+        [few] Проверено { $files } файла
+        [many] Проверено { $files } файлов
+       *[other] Проверено { $files } файла
+    }, поиск продолжается…
+
+workspace-search-stopped = Поиск остановлен до первого совпадения
+
+workspace-search-tool-stop = Остановить поиск

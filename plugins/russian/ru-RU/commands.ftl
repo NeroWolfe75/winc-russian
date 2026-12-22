@@ -556,3 +556,11 @@ cmd-new-plugin = Плагины: Новый плагин…
 cmd-edit-snippets = Править сниппеты
 cmd-edit-project-snippets = Сниппеты проекта
 completion-kind-snippet = Сниппет
+
+cmd-duplicate-line-or-selection = Дублировать строку или выделение
+
+cmd-git-merge-branch = Git: Слить ветку…
+
+cmd-split-terminal-down = Разделить терминал вниз
+
+cmd-split-terminal-right = Разделить терминал вправо

@@ -35,7 +35,6 @@ config-debug-draft-invalid = В .winc/run.json есть ошибки. Испра
 ## Problems with setting values.
 
 config-theme-invalid = { $name } должно быть auto, dark или light; пропущено
-config-app-icon-invalid = { $name }: неизвестная иконка; пропущено
 config-window-color-invalid = { $name } должно быть цветом #RRGGBB; пропущено
 config-render-whitespace-invalid = { $name } должно быть none, boundary, selection, leading, trailing или all; пропущено
 config-bracket-guides-invalid = { $name } должно быть false, true или "active"; пропущено

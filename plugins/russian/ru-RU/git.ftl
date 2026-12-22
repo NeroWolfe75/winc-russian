@@ -1257,3 +1257,5 @@ git-combined-expand-files = Развернуть все файлы
 git-generate-prompt-failed = Нет доступа к промпту коммита: { $error }
 git-log-repositories-all = Все репозитории
 git-log-repositories-count = { $count } репозиториев
+
+git-merge-branch-picker-placeholder = Слить ветку с «{ $branch }»

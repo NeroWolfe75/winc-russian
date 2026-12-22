@@ -1,6 +1,11 @@
 # Changelog
 
-## 1.2.1
+## 1.3.0
+
+- Synchronize with Winc 0.3.1030 dev at f0e1e8558492a3c50eb7578c64d56eadef87e405.
+- Translate 13 new messages and remove 10 obsolete application icon messages.
+
+### Corrections
 
 - Fix count variables in plugin summaries and imports.
 - Escape Markdown image filename placeholders in Fluent.
